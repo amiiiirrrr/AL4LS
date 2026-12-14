@@ -1,6 +1,6 @@
 # AL4LS · Active Learning for Laparoscopic Video Segmentation
 
-AL4LS compares which surgical video frames to annotate for semantic segmentation with DeepLabV3+. It simulates an annotation workflow by training on a small labeled set, selecting frames from a pool, and using their existing masks in the next training round. The accompanying study examines how frame redundancy and class imbalance affect sampling on CholecSeg8k, Dresden, EndoVis 2018, and our dataset. [Accepted manuscript](https://biblio.ugent.be/publication/01KTX9RNX5EFE59SA021THCR8P)
+AL4LS compares which surgical video frames to annotate for semantic segmentation with DeepLabV3+. It simulates an annotation workflow by training on a small labeled set, selecting frames from a pool, and using their existing masks in the next training round. The accompanying study examines how frame redundancy and class imbalance affect sampling on CholecSeg8k, Dresden, EndoVis 2018, and our dataset.
 
 ## Installation
 
